@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Canes Restaurant</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+.hero{
+    height:100vh;
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1600');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:5rem;
+    letter-spacing:5px;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:1.2rem;
+    color:#ddd;
+}
+
+.btn{
+    margin-top:30px;
+    padding:14px 30px;
+    background:#d4a373;
+    color:white;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#c08a58;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#d4a373;
+}
+
+.about{
+    text-align:center;
+    max-width:800px;
+    margin:auto;
+    line-height:1.8;
+    color:#ccc;
+}
+
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#1c1c1c;
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.card h3{
+    color:#d4a373;
+    margin-bottom:10px;
+}
+
+.contact{
+    text-align:center;
+    color:#ccc;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#0a0a0a;
+    color:#888;
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+    <h1>CANES</h1>
+    <p>Where Taste Meets Elegance</p>
+    <a href="#menu" class="btn">Explore Menu</a>
+</div>
+
+<section>
+    <h2>About Us</h2>
+    <div class="about">
+        Welcome to Canes, a modern dining experience crafted for food lovers.
+        Enjoy premium flavors, a cozy atmosphere, and unforgettable moments
+        with friends and family.
+    </div>
+</section>
+
+<section id="menu">
+    <h2>Our Specials</h2>
+    <div class="menu">
+        <div class="card">
+            <h3>Signature Burger</h3>
+            <p>Juicy grilled perfection.</p>
+        </div>
+
+        <div class="card">
+            <h3>Italian Pasta</h3>
+            <p>Rich creamy flavor.</p>
+        </div>
+
+        <div class="card">
+            <h3>Wood Fired Pizza</h3>
+            <p>Freshly baked delight.</p>
+        </div>
+
+        <div class="card">
+            <h3>Chocolate Dessert</h3>
+            <p>Sweet ending to your meal.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Contact</h2>
+    <div class="contact">
+        📍 Jaipur, Rajasthan<br><br>
+        📞 +91 9ccc5 43xx0<br><br>
+        ✉ canesrestaurant@email.com
+    </div>
+</section>
+
+<footer>
+    © 2026 Canes Restaurant. All Rights Reserved.
+</footer>
+
+</body>
+</html>
